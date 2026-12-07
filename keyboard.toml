@@ -125,7 +125,7 @@ combos = [
 [rmk]
 combo_max_num = 32
 ble_profiles_num = 5
-debounce_time = 5
+debounce_time = 15
 split_central_sleep_timeout_seconds = 900
 
 [light]
@@ -137,7 +137,7 @@ scrolllock = { pin = "P0_09", low_active = false }
 enabled = true
 
 [ble]
-enabled = true
+enabled = false
 default_tx_power = 8
 battery_adc_pin = "vddh"
 charge_led = { pin = "P1_13", low_active = false }
